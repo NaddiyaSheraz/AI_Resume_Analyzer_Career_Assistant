@@ -92,8 +92,8 @@ export default function Login() {
 
           <div className="login-options">
 
-            <label>
-              <input type="checkbox"/>
+            <label >
+              <input type="checkbox" className="rem"/>
               Remember me
             </label>
 

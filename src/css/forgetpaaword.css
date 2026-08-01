@@ -9,7 +9,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #f4f7fc;
+  background: #1E293B;
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -63,7 +63,7 @@
   padding: 12px;
   border: none;
   border-radius: 8px;
-  background: #2563eb;
+   background: linear-gradient(90deg, #6366F1, #22D3EE)!important;
   color: white;
   font-size: 16px;
   cursor: pointer;

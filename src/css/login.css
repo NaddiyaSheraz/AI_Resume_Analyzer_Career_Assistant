@@ -19,12 +19,15 @@ height:100vh;
 
 .left-side{
 flex:1;
-background:linear-gradient(135deg,#0b1120,#1f2937);
+/* background:linear-gradient(135deg,#0b1120,#1f2937); */
+background: radial-gradient(circle at 15% 10%, rgba(99,102,241,0.35), transparent 45%),
+    radial-gradient(circle at 85% 85%, rgba(34,211,238,0.18), transparent 50%),
+    #0B1120;
 display:flex;
 flex-direction:column;
 justify-content:center;
 padding:60px;
-color:white;
+color:white !important;
 }
 
 .logo{
@@ -34,12 +37,14 @@ gap:10px;
 font-size:26px;
 font-weight:700;
 margin-bottom:40px;
-color:#10A37F;
+color:#F8FAFC;
 }
 
 .left-side h1{
 font-size:48px;
 margin-bottom:20px;
+color:white !important;
+
 }
 
 .left-side p{
@@ -64,7 +69,7 @@ border-radius:15px;
 }
 
 .login-form h2{
-color:white;
+color:white !important;
 margin-bottom:30px;
 text-align:center;
 }
@@ -102,15 +107,19 @@ margin-bottom:20px;
 color:white;
 }
 
+.rem {
+    margin-right: 10px;
+}
+
 .login-options a{
-color:#10A37F;
+color: #5fe7e7;
 text-decoration:none;
 }
 
 .login-btn{
 width:100%;
 padding:14px;
-background:#10A37F;
+background: linear-gradient(90deg, #6366F1, #22D3EE);
 border:none;
 border-radius:10px;
 font-size:17px;
@@ -125,7 +134,7 @@ color:white;
 }
 
 .signup-link a{
-color:#10A37F;
+color:#5fe7e7;
 text-decoration:none;
 }
 
