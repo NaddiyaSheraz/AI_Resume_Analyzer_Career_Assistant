@@ -111,7 +111,7 @@ export default function SignupPage() {
   }
  
   return (
-    <div className="ara-root">
+    <div className="ara-root cons">
       {/* <style>{css}</style> */}
  
       <div className="ara-panel ara-panel-left">
@@ -256,7 +256,7 @@ export default function SignupPage() {
           </button>
  
           <p className="ara-login-link">
-            Already have an account? <a href="#login">Log in</a>
+            Already have an account? <a href="/login">Log in</a>
           </p>
         </form>
       </div>
