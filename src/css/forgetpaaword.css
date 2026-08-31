@@ -9,7 +9,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: #1E293B;
+  background: #F97316;
   font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -18,18 +18,18 @@
   background: #fff;
   padding: 35px;
   border-radius: 12px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 25px rgba(249, 115, 22, 0.6);
 }
 
 .forgot-card h2 {
   text-align: center;
-  color: #2563eb;
+  color: #F97316;
   margin-bottom: 10px;
 }
 
 .forgot-card p {
   text-align: center;
-  color: #666;
+  color: #fda362;
   margin-bottom: 25px;
   font-size: 15px;
 }
@@ -42,6 +42,7 @@
   display: block;
   font-weight: 600;
   margin-bottom: 8px;
+  color: #F97316;
 }
 
 .form-group input {
@@ -49,13 +50,17 @@
   padding: 12px;
   border: 1px solid #ccc;
   border-radius: 8px;
+  background-color: #F97316;
   outline: none;
   font-size: 15px;
   transition: 0.3s;
 }
+.form-group input::placeholder{
+  color: #FFF7ED;
+}
 
 .form-group input:focus {
-  border-color: #2563eb;
+  border-color: #F97316;
 }
 
 .reset-btn {
@@ -63,16 +68,16 @@
   padding: 12px;
   border: none;
   border-radius: 8px;
-   background: linear-gradient(90deg, #6366F1, #22D3EE)!important;
+   background: linear-gradient(90deg, #fda362, #F97316)!important;
   color: white;
   font-size: 16px;
   cursor: pointer;
   transition: 0.3s;
 }
 
-.reset-btn:hover {
+/* .reset-btn:hover {
   background: #1d4ed8;
-}
+} */
 
 .back-login {
   text-align: center;
@@ -80,7 +85,7 @@
 }
 
 .back-login a {
-  color: #2563eb;
+  color: #F97316;
   text-decoration: none;
   font-weight: 600;
 }
