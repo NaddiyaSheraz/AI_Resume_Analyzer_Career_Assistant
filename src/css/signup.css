@@ -23,10 +23,11 @@
 }
  
 .ara-panel-left {
-  background:
+  /* background:
     radial-gradient(circle at 15% 10%, rgba(99,102,241,0.35), transparent 45%),
     radial-gradient(circle at 85% 85%, rgba(34,211,238,0.18), transparent 50%),
-    #0B1120;
+    #0B1120; */
+    
   justify-content: space-between;
   position: relative;
   overflow: hidden;
@@ -48,14 +49,15 @@
   font-weight: 700;
   font-size: 18px;
   letter-spacing: 0.02em;
-  color: #F8FAFC;
+  /* color: #F8FAFC; */
+  color: #FD7F2C !important;
 }
  
 .ara-logo {
   width: 34px;
   height: 34px;
   border-radius: 9px;
-  background: linear-gradient(135deg, #A78BFA, #22D3EE);
+  background: #FFF7ED;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -77,7 +79,7 @@
 }
  
 .ara-gradient-text {
-  background: linear-gradient(90deg, #A78BFA, #22D3EE);
+  background: linear-gradient(90deg, #fab78b, #ddf4f8);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -86,14 +88,14 @@
 .ara-hero p {
   font-size: 15px;
   line-height: 1.6;
-  color: #94A3B8;
+  color: #FFF7ED;
   margin: 0;
 }
  
 .ara-scan-card {
   position: relative;
-  background: rgba(15,23,41,0.7);
-  border: 1px solid rgba(148,163,184,0.15);
+  background: #FFF7ED;
+  border: 1px solid #FD7F2C;
   border-radius: 14px;
   padding: 22px 20px 26px;
   max-width: 400px;
@@ -106,8 +108,8 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent, #22D3EE, transparent);
-  box-shadow: 0 0 12px 2px rgba(34,211,238,0.6);
+  background: linear-gradient(90deg, transparent, #F97316, transparent);
+  box-shadow: 0 0 12px 2px rgba(253, 127, 44, 0.9);
   animation: ara-scan 2.8s ease-in-out infinite;
 }
  
@@ -121,12 +123,12 @@
 .ara-scan-row {
   height: 8px;
   border-radius: 4px;
-  background: rgba(148,163,184,0.18);
+  background: #F97316;
   margin-bottom: 10px;
 }
  
 .ara-scan-row-accent {
-  background: linear-gradient(90deg, #A78BFA, #22D3EE);
+  background: linear-gradient(90deg, #FD7F2C, #F28C28);
   opacity: 0.85;
 }
  
@@ -135,9 +137,9 @@
   margin-top: 8px;
   font-size: 12px;
   font-weight: 600;
-  color: #22D3EE;
-  background: rgba(34,211,238,0.1);
-  border: 1px solid rgba(34,211,238,0.3);
+  color: #FD7F2C;
+  background: rgb(245, 226, 197);
+  border: 1px solid #F97316;
   padding: 4px 10px;
   border-radius: 999px;
 }
@@ -164,7 +166,7 @@
 .ara-stats span {
   font-size: 12px;
   /* color: #64748B; */
-  color: rgba(34,211,238,0.3);
+  color: #FFF7ED;
 }
  
 .ara-form {
@@ -184,13 +186,13 @@
   font-size: 26px;
   font-weight: 700;
   /* color: #F8FAFC; */
-  color: black; 
+  color: #F28C28; 
   margin: 0 0 6px;
 }
  
 .ara-form-header p {
   font-size: 14px;
-  color: #94A3B8;
+  color: #fda362;
   margin: 0;
 }
  
@@ -203,23 +205,32 @@
 .ara-field label {
   font-size: 15px;
   font-weight: 600;
-  color: rgba(67, 81, 81, 0.7);
+  color: #F97316;
 }
  
 .ara-input-wrap {
   display: flex;
   align-items: center;
   gap: 8px;
-  background: #131E33;
-  border: 1px solid rgba(148,163,184,0.2);
+  background:   #FD7F2C;
+  border: 1px solid rgb(225, 229, 236);
   border-radius: 10px;
   padding: 0 12px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  color: #FFF7ED !important;
 }
  
 .ara-input-wrap:focus-within {
-  border-color: #22D3EE;
+  border-color: #FFF7ED;
   box-shadow: 0 0 0 3px rgba(34,211,238,0.15);
+}
+
+.ara-input-wrap input::placeholder {
+    color: #eee2d9 !important;
+}
+
+.inputFie {
+  color: #FFF7ED;
 }
  
 .ara-input-error {
@@ -246,14 +257,10 @@
   font-family: 'Inter', sans-serif;
 }
  
-.ara-input-wrap input::placeholder {
-  color: #475569;
-}
- 
 .ara-eye-btn {
   background: none;
   border: none;
-  color: #64748B;
+  color: #F97316;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -282,7 +289,7 @@
 .ara-strength-track {
   flex: 1;
   height: 4px;
-  background: rgba(148,163,184,0.18);
+  background: #F97316;
   border-radius: 2px;
   overflow: hidden;
 }
@@ -310,7 +317,7 @@
   padding: 13px;
   border: none;
   border-radius: 10px;
-  background: linear-gradient(90deg, #6366F1, #22D3EE);
+  background: linear-gradient(90deg, #F97316, #f98c44);
   color: #0B1120;
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
@@ -331,12 +338,12 @@
 .ara-login-link {
   text-align: center;
   font-size: 13.5px;
-  color: #94A3B8;
+  color: #F97316;
   margin: 4px 0 0;
 }
  
 .ara-login-link a {
-  color: #5fe7e7;
+  color: #F97316;
   text-decoration: none;
   font-weight: 700;
 }

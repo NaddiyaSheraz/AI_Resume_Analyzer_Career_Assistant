@@ -173,7 +173,7 @@ export default function SignupPage() {
             name="fullName"
             type="text"
             placeholder="Amina Khan"
-            icon={<User size={17} />}
+            icon={<User className="inputFie" size={17} />}
             value={form.fullName}
             error={touched.fullName && errors.fullName}
             onChange={handleChange}
@@ -185,7 +185,7 @@ export default function SignupPage() {
             name="email"
             type="email"
             placeholder="you@example.com"
-            icon={<Mail size={17} />}
+            icon={<Mail className="inputFie" size={17} />}
             value={form.email}
             error={touched.email && errors.email}
             onChange={handleChange}
@@ -197,7 +197,7 @@ export default function SignupPage() {
             name="password"
             type={showPassword ? "text" : "password"}
             placeholder="At least 8 characters"
-            icon={<Lock size={17} />}
+            icon={<Lock className="inputFie" size={17} />}
             value={form.password}
             error={touched.password && errors.password}
             onChange={handleChange}
@@ -209,7 +209,7 @@ export default function SignupPage() {
                 onClick={() => setShowPassword((s) => !s)}
                 aria-label={showPassword ? "Hide password" : "Show password"}
               >
-                {showPassword ? <EyeOff size={17} /> : <Eye size={17} />}
+                {showPassword ? <EyeOff className="inputFie" size={17} /> : <Eye className="inputFie" size={17} />}
               </button>
             }
           />
@@ -234,7 +234,7 @@ export default function SignupPage() {
             name="confirmPassword"
             type={showConfirmPassword ? "text" : "password"}
             placeholder="Re-enter your password"
-            icon={<Lock size={17} />}
+            icon={<Lock className="inputFie" size={17} />}
             value={form.confirmPassword}
             error={touched.confirmPassword && errors.confirmPassword}
             onChange={handleChange}
@@ -246,7 +246,7 @@ export default function SignupPage() {
                 onClick={() => setShowConfirmPassword((s) => !s)}
                 aria-label={showConfirmPassword ? "Hide password" : "Show password"}
               >
-                {showConfirmPassword ? <EyeOff size={17} /> : <Eye size={17} />}
+                {showConfirmPassword ? <EyeOff className="inputFie" size={17} /> : <Eye className="inputFie" size={17} />}
               </button>
             }
           />
