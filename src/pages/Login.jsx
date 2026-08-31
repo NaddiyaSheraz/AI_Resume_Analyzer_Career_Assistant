@@ -61,7 +61,7 @@ export default function Login() {
           <h2>Sign In</h2>
 
           <div className="input-box">
-            <Mail size={18}/>
+            <Mail className="mail" size={18}/>
             <input
               type="email"
               placeholder="Email"
@@ -72,7 +72,7 @@ export default function Login() {
           </div>
 
           <div className="input-box">
-            <Lock size={18}/>
+            <Lock className="mail" size={18}/>
             <input
               type={showPassword ? "text":"password"}
               placeholder="Password"
@@ -85,14 +85,14 @@ export default function Login() {
               type="button"
               onClick={()=>setShowPassword(!showPassword)}
             >
-              {showPassword ? <EyeOff size={18}/> : <Eye size={18}/>}
+              {showPassword ? <EyeOff className="mail" size={18}/> : <Eye className="mail" size={18}/>}
             </button>
 
           </div>
 
           <div className="login-options">
 
-            <label >
+            <label className="remLeb">
               <input type="checkbox" className="rem"/>
               Remember me
             </label>
